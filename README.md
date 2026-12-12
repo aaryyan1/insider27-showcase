@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/insider27-banner.png" alt="Insider 27 logo: a low-poly gold football with a rising market arrow" width="820"></p>
+
 # Insider 27: Market Analytics for EA SPORTS FC 27
 
 > **Showcase only.** This repository shows the project with screenshots and a description. The source code is in a private repository and is **not** published here. See [Source code and usage](#source-code-and-usage).
