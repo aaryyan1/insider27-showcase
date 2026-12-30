@@ -22,13 +22,21 @@ It only gives recommendations. It never connects to an EA account and never auto
 
 ## Screenshots
 
+*Taken from the running app with a demo account. Cards, prices and charts are real market data the app recorded up to 13 December 2026.*
+
+### Card details: price history, break-even price and PlayStyles for any card
+![Card details](screenshots/07-card-price-history.png)
+
 ### SBCs & Evolutions: what each new challenge will consume, and whether the buy window is still open
 ![SBCs and Evolutions](screenshots/02-sbc-investments.png)
 
 ### Team Builder: squad rating, chemistry and true strength, with upgrades within your budget
 ![Team Builder](screenshots/03-team-builder-chemistry.png)
 
-### The numbers: fodder price index and sell signals
+### Compare: up to six cards side by side
+![Compare players](screenshots/06-compare-players.png)
+
+### The numbers: fodder price index with buy and sell signals
 ![Numbers](screenshots/04-numbers-fodder-index.png)
 
 ### Market: every tradeable card with live prices, ratings and 7-day trends
@@ -45,7 +53,7 @@ It only gives recommendations. It never connects to an EA account and never auto
 | Testing | An offline simulation suite with 100+ checks on saved real data: planted price patterns, exact chemistry cases, paper-trading maths, upgrade limits |
 | Deployment | A Google Cloud VM with CI/CD from GitHub Actions, plus scripted backup and restore |
 
-About 8,000 lines of code: roughly 5,400 of Python and 2,700 of JavaScript, CSS and HTML.
+About 8,000 lines of code: roughly 5,600 of Python and 2,700 of JavaScript, CSS and HTML.
 
 ## Source code and usage
 
